@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.ruff_cache/
+*.pyc
+*.csv
+*.json
+*.data
+*.log
+*.zip
+*.pdf
+*.docx
+*.pkl
+*.joblib
+.env
